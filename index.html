@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>白線サバイバル</title>
+<meta name="claude:search" content="白線の上だけを歩いて家に帰る、縦画面・片手操作のアクションゲーム。押すと歩き、指を左右に動かすとついてきて、離すと止まり、上フリックでジャンプする。白線以外は溶岩。車、点滅、崩れる線、夕闇を避けて400m先の家を目指す。クリアするとエンドレスが遊べる。">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#2a1420">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="白線サバイバル">
+<meta name="description" content="白線の外は、溶岩。白線の上だけを歩いて、家まで帰るアクションゲーム。">
+<!-- リンクを貼ったときの表示。画像とURLは、公開先に合わせた絶対URLにする -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="白線サバイバル">
+<meta property="og:description" content="白線の外は、溶岩。白線の上だけを歩いて、家まで帰れるか？">
+<meta property="og:url" content="https://ukyooo0326-hub.github.io/HakuSava/">
+<meta property="og:image" content="https://ukyooo0326-hub.github.io/HakuSava/icons/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="canvas" aria-label="ゲーム画面"></canvas>
+  <div id="hud">
+    <div id="dist"><small id="before"></small><b id="meters">0</b>m</div>
+    <div id="sub"></div>
+    <div id="safe">3歩までセーフ</div>
+  </div>
+  <button id="mute" type="button" aria-label="音を消す"></button>
+  <div id="combo"></div>
+  <div id="part"></div>
+
+  <div id="menu">
+    <h1>白線サバイバル</h1>
+    <p>白線の外は、溶岩。</p>
+    <div id="choices">
+    <button id="home" type="button"><b>家まで帰る</b><span id="homeInfo"></span></button>
+    <button id="endless" type="button"><b>エンドレス</b><span id="endlessInfo"></span></button>
+    <button id="movie" type="button">ムービーを見る</button>
+    </div>
+  </div>
+
+  <button id="gate" type="button"><b>タップではじめる</b><span>音が出ます</span></button>
+  <div id="skip">タップでスキップ</div>
+
+  <div id="ready">
+    <ul>
+      <li><b>押す</b>と歩く</li>
+      <li><b>左右</b>に動かすとついてくる</li>
+      <li><b>離す</b>と止まる</li>
+      <li><b>上フリック</b>でジャンプ</li>
+    </ul>
+    <p>車道に入る前に、前と後ろの車を見よう</p>
+    <p class="pc">PC：スペース長押しで歩く、←→で左右、↑でジャンプ</p>
+    <p class="go">画面を押してスタート</p>
+  </div>
+
+  <div id="result">
+    <h2 id="reason"></h2>
+    <div id="stars"><i></i><i></i><i></i></div>
+    <p id="lead"></p>
+    <p><span id="score"></span> <span id="unit"></span></p>
+    <p id="record"></p>
+    <p id="unlock">エンドレスが遊べるようになった！</p>
+    <div class="row">
+      <button id="toMenu" type="button">タイトルへ</button>
+      <a id="share" href="https://x.com/" target="_blank" rel="noopener">Xに投稿する</a>
+    </div>
+    <p class="go">画面タップでもう一回</p>
+  </div>
+</div>
+<script src="config.js"></script>
+<script src="js/parts.js"></script>
+<script src="js/course.js"></script>
+<script src="js/game.js"></script>
+<script src="js/render.js"></script>
+<script src="js/title.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/music.js"></script>
+<script src="js/input.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
